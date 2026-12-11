@@ -1,3 +1,4 @@
+
 # Banking & Financial Risk Analytics Platform
 
 ## Project Overview
@@ -58,3 +59,6 @@ Repayment trends, outstanding balances, overdue accounts and risk category distr
 ## Project Outcome
 
 The final solution provides management with a consolidated view of banking operations and supports better decision-making through interactive dashboards and analytical insights.
+
+# Banking-Financial-Risk-Analytics
+>>>>>>> 0fe9bdda337a8949e9aa2342e918c005f46a98a9
