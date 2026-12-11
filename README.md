@@ -62,3 +62,4 @@ The final solution provides management with a consolidated view of banking opera
 
 # Banking-Financial-Risk-Analytics
 >>>>>>> 0fe9bdda337a8949e9aa2342e918c005f46a98a9
+Project documentation reviewed and updated.git add 
